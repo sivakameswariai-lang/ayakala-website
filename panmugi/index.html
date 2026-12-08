@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panmugi – One Teammate. Many Roles.</title>
+<meta name="description" content="Panmugi – the one with many faces. A friendly helper being built for schools, clinics and businesses, starting with admission enquiries and appointment bookings. Powered by Ayakala.">
+<link rel="icon" href="../assets/favicon-panmugi.png">
+<link rel="canonical" href="https://ayakala.com/panmugi/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panmugi">
+<meta property="og:url" content="https://ayakala.com/panmugi/">
+<meta property="og:title" content="Panmugi – One Teammate. Many Roles.">
+<meta property="og:description" content="A friendly helper for schools, clinics and businesses – starting with admission enquiries and appointment bookings. Coming soon. Powered by Ayakala.">
+<meta property="og:image" content="https://ayakala.com/assets/og-panmugi.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Panmugi","applicationCategory":"BusinessApplication","description":"A friendly helper for schools, clinics and businesses – starting with admission enquiries and appointment bookings. Coming soon.","url":"https://ayakala.com/panmugi/","publisher":{"@type":"Organization","name":"Ayakala","url":"https://ayakala.com/"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Outfit:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly, bright, reassuring – a helpful colleague, not a robot
+   IDEA: light through a prism – one teammate spreading into many roles
+   PICTURE: the rainbow P, large, with soft rainbow arcs at the band's edges
+   COLOUR and TYPE: indigo ink on soft lavender, rainbow accents, saffron divider; Outfit throughout
+   LAYOUT: centred hero, role cards, simple three-step explainer, honest "coming soon" */
+:root{color-scheme:light;--ind:#2d0196;--ind-d:#1f0170;--lav:#f3effd;--lav2:#e6ddfa;--ink:#24213a;--muted:#5c5873;--saffron:#ef8a1f;--teal:#076c59;--line:#e2dcf2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Outfit",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;text-wrap:balance;margin:0 0 .4em;font-weight:600}
+h2{font-size:clamp(30px,4vw,42px);color:var(--ind)}
+h3{font-size:22px;color:var(--ind)}
+p{margin:0 0 1em;max-width:66ch}
+.ta{font-family:"Noto Sans Tamil","Outfit",sans-serif}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.wrap{max-width:1140px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:17px}
+.btn-i{background:var(--ind);color:#fff}
+.btn-o{border:2px solid var(--ind);color:var(--ind)}
+.div{display:flex;align-items:center;gap:12px;justify-content:center;margin:16px auto 20px;width:min(320px,70%)}
+.div::before,.div::after{content:"";flex:1;height:2px;background:var(--saffron)}
+.div i{width:12px;height:12px;background:var(--saffron);transform:rotate(45deg)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,18px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ind)}
+.brand img{width:38px;height:38px;object-fit:contain}
+.brand span{font-size:24px;font-weight:700;letter-spacing:.02em}
+nav{display:flex;gap:4px 18px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--ink);font-weight:500;padding:8px 2px}
+nav a:hover{color:var(--ind)}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="../assets/panmugi-mark.png" alt=""><span>PANMUGI</span></a>
+    <nav aria-label="Main">
+      <a href="#roles">Roles</a>
+      <a href="#demo">Example</a>
+      <a href="#how">How it works</a>
+      <a href="#contact">Contact</a>
+      <a href="../">Ayakala</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;overflow:hidden;text-align:center;background:linear-gradient(180deg,#fff,var(--lav))}
+.hero .arc{position:absolute;width:min(420px,55vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle closest-side,transparent 54.6%,#e81e3c 54.9% 60.3%,#f56e14 60.6% 66.0%,#fabe14 66.2% 71.6%,#3cb946 71.9% 77.3%,#14bedc 77.6% 83.0%,#285ae6 83.3% 88.6%,#8228d2 89.0% 94.3%,#dc32c8 94.6% 100.0%,transparent 100%);opacity:.9;pointer-events:none}
+.hero .a1{right:calc(min(420px,55vw)/-2.4);bottom:calc(min(420px,55vw)/-2.4)}
+.hero .a2{left:calc(min(420px,55vw)/-2);top:calc(min(420px,55vw)/-2);transform:scale(.7)}
+.hero .wrap{position:relative}
+.pmark{width:min(250px,54vw);margin:0 auto 6px;cursor:pointer}
+.pmark svg{display:block;width:100%;height:auto;overflow:visible}
+.pmark .sil{animation:rise .7s ease-out both,out .4s ease-in 4.4s forwards}
+.pmark .per{opacity:0;animation:fadein .6s ease-out 1s forwards}
+.pmark .base{opacity:0;animation:fadein .7s ease-out 1.9s forwards}
+.pmark .beam{transform-box:fill-box;transform-origin:left center;animation:beam .7s ease-in 1.8s both}
+.pmark .flash{transform-box:fill-box;transform-origin:center;animation:flash .8s ease-out 2.45s both}
+.pmark .bw{transform-box:view-box;transform-origin:225px 318px;animation:spread .8s cubic-bezier(.2,.7,.3,1) both}
+.hero h1 .t1{display:inline-block;animation:rise .7s ease-out 2.1s both}
+.hero h1 .t2{display:inline-block;animation:rise .7s ease-out 3.3s both}
+.hero .div{animation:rise .7s ease-out 4.5s both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.pmark .fin{opacity:0;animation:fadein .5s ease-in 4.4s forwards}
+@keyframes fadein{to{opacity:1}}
+@keyframes out{to{opacity:0}}
+@keyframes beam{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes spread{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes flash{0%{opacity:0;transform:scale(.3)}35%{opacity:.95}100%{opacity:0;transform:scale(1.6)}}
+.hero h1{font-size:clamp(36px,6vw,64px);color:var(--ind)}
+.hero .sub{font-size:clamp(18px,2.2vw,21px);color:var(--muted);margin:0 auto 12px}
+.hero .soon{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:600;color:var(--ind);margin-bottom:26px}
+.hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.pow{margin:22px auto 0;color:var(--muted);font-size:15px}
+.pow a{font-family:"Marcellus",serif;color:var(--teal);text-decoration:none;font-size:18px;letter-spacing:.06em}
+</style>
+<section class="band hero" id="top">
+  <div class="arc a1" aria-hidden="true"></div>
+  <div class="arc a2" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="pmark" id="pmark" title="Tap to play again">
+<svg viewBox="0 0 640 768" role="img" aria-label="Panmugi logo: the letter P, a person inside it, white light entering, and a rainbow of roles unfolding">
+<defs>
+<mask id="mb" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="768"><rect class="beam" x="0" y="245" width="250" height="145" fill="#fff"/></mask>
+<mask id="m1" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="768"><circle class="bw" style="animation-delay:4.04s" cx="225" cy="318" r="560" fill="#fff"/></mask><mask id="m2" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="768"><circle class="bw" style="animation-delay:3.80s" cx="225" cy="318" r="560" fill="#fff"/></mask><mask id="m3" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="768"><circle class="bw" style="animation-delay:3.56s" cx="225" cy="318" r="560" fill="#fff"/></mask><mask id="m4" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="768"><circle class="bw" style="animation-delay:3.32s" cx="225" cy="318" r="560" fill="#fff"/></mask><mask id="m5" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="768"><circle class="bw" style="animation-delay:3.08s" cx="225" cy="318" r="560" fill="#fff"/></mask><mask id="m6" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="768"><circle class="bw" style="animation-delay:2.84s" cx="225" cy="318" r="560" fill="#fff"/></mask><mask id="m7" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="768"><circle class="bw" style="animation-delay:2.60s" cx="225" cy="318" r="560" fill="#fff"/></mask>
+<radialGradient id="fl"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<image class="sil" href="../assets/p-sil.png" width="640" height="768"/>
+<image href="../assets/p-lightbg.png" width="640" height="768" mask="url(#mb)"/>
+<image class="base" href="../assets/p-base.png" width="640" height="768"/>
+<image class="per" href="../assets/p-person.png" width="640" height="768"/>
+<image href="../assets/p-b1.png" width="640" height="768" mask="url(#m1)"/><image href="../assets/p-b2.png" width="640" height="768" mask="url(#m2)"/><image href="../assets/p-b3.png" width="640" height="768" mask="url(#m3)"/><image href="../assets/p-b4.png" width="640" height="768" mask="url(#m4)"/><image href="../assets/p-b5.png" width="640" height="768" mask="url(#m5)"/><image href="../assets/p-b6.png" width="640" height="768" mask="url(#m6)"/><image href="../assets/p-b7.png" width="640" height="768" mask="url(#m7)"/>
+<image href="../assets/p-light.png" width="640" height="768" mask="url(#mb)"/>
+<image class="fin" href="../assets/panmugi-mark.png" width="640" height="768"/>
+<circle class="flash" cx="225" cy="318" r="95" fill="url(#fl)" opacity="0"/>
+</svg></div>
+    <h1><span class="t1">One Teammate.</span> <span class="t2">Many Roles.</span></h1>
+    <div class="div" aria-hidden="true"><i></i></div>
+    <p class="sub">Friendly help for schools, clinics and businesses.</p>
+    <span class="soon">Coming soon</span>
+    <div class="cta">
+      <a class="btn btn-i" href="#contact">Join early access</a>
+      <a class="btn btn-o" href="#demo">See an example</a>
+    </div>
+    <p class="pow">Powered by <a href="../">AYAKALA</a></p>
+  </div>
+</section>
+
+<style>
+.meaning{text-align:center}
+.meaning p{margin:0 auto;font-size:19px;color:var(--ink)}
+.meaning .big{font-size:clamp(26px,3.4vw,34px);color:var(--ind);font-weight:600;margin-bottom:10px}
+</style>
+<section class="band meaning">
+  <div class="wrap">
+    <p class="big">Panmugi (<span class="ta">பன்முகி</span>) means “the one with many faces”.</p>
+    <p>One helper, ready to take on the different roles your front desk handles every day – so your people have more time for people.</p>
+  </div>
+</section>
+
+<style>
+.roles{background:var(--lav)}
+.roles .head{text-align:center;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 24px;position:relative}
+.card .st{position:absolute;top:18px;right:18px;font-size:13px;font-weight:600;border-radius:999px;padding:3px 10px;background:#fff4e6;color:#9a5208}
+.card.next .st{background:#eef0f4;color:#5c5873}
+.card svg{width:48px;height:48px;margin-bottom:12px}
+.card p{color:var(--muted);margin:0}
+.card ul{color:var(--muted);margin:10px 0 0;padding-left:20px}
+</style>
+<section class="band roles" id="roles">
+  <div class="wrap">
+    <div class="head">
+      <h2>The roles we are starting with</h2>
+      <p style="margin:0 auto;color:var(--muted)">We are building these first. More roles will follow, one at a time.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <span class="st">Coming soon</span>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 20 24 9l18 11" fill="none" stroke="#2d0196" stroke-width="3" stroke-linejoin="round"/><rect x="11" y="20" width="26" height="19" rx="2" fill="none" stroke="#2d0196" stroke-width="3"/><rect x="20" y="28" width="8" height="11" fill="#ef8a1f"/></svg>
+        <h3>School admissions</h3>
+        <p>Answers parents' admission questions any time of day:</p>
+        <ul><li>Classes, fees and documents needed</li><li>Admission dates and process</li><li>Passes detailed requests to your staff</li></ul>
+      </div>
+      <div class="card">
+        <span class="st">Coming soon</span>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="34" height="30" rx="4" fill="none" stroke="#2d0196" stroke-width="3"/><path d="M7 19h34M16 6v8M32 6v8" stroke="#2d0196" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="29" r="5" fill="#ef8a1f"/></svg>
+        <h3>Clinic appointments</h3>
+        <p>A friendly front desk for clinics:</p>
+        <ul><li>Timings, doctors and common questions</li><li>Helps patients book appointments</li><li>Hands urgent or medical questions to your team</li></ul>
+      </div>
+      <div class="card next">
+        <span class="st">Later</span>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="16" cy="24" r="4" fill="#c24bd6"/><circle cx="24" cy="24" r="4" fill="#2fbfdc"/><circle cx="32" cy="24" r="4" fill="#f2c230"/></svg>
+        <h3>More roles</h3>
+        <p>Receptionist, customer support and more – added only when each one is tested and ready.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.demo .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.phone{background:#efe7dd;border-radius:28px;padding:18px 14px;border:8px solid #22203a;max-width:380px;width:100%;margin:0 auto;box-shadow:0 18px 40px rgba(45,1,150,.15)}
+.phone .bar{display:flex;align-items:center;gap:10px;background:#2d0196;color:#fff;border-radius:14px;padding:8px 12px;margin-bottom:12px;font-weight:600;font-size:15px}
+.phone .bar img{width:26px;height:26px;background:#fff;border-radius:50%;padding:2px}
+.msg{max-width:84%;padding:9px 13px;border-radius:14px;margin:8px 0;font-size:15px;line-height:1.45}
+.msg.p{background:#fff;margin-right:auto;border-top-left-radius:4px}
+.msg.b{background:#dcd2fa;margin-left:auto;border-top-right-radius:4px}
+.msg.h{background:#fff4e6;margin:12px auto;text-align:center;font-size:13px;color:#7a4306;border-radius:999px;max-width:none}
+.label{display:inline-block;background:#fff4e6;color:#9a5208;border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600;margin-bottom:12px}
+.demo ul{color:var(--muted);padding-left:20px}
+@media(max-width:820px){.demo .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band demo" id="demo">
+  <div class="wrap">
+    <div>
+      <span class="label">Example conversation – for illustration only</span>
+      <h2>What a chat with Panmugi could look like</h2>
+      <p>This is a sample to show the idea. The school, details and replies are made up. A real Panmugi uses only the information your school approves.</p>
+      <ul>
+        <li>Answers common admission questions straight away</li>
+        <li>Shares only approved details</li>
+        <li>Hands over to your staff when a person is needed</li>
+      </ul>
+    </div>
+    <div class="phone" role="img" aria-label="Sample chat between a parent and Panmugi about school admissions">
+      <div class="bar"><img src="../assets/panmugi-mark.png" alt="">Sample School · Admissions</div>
+      <div class="msg p">Hello, are LKG admissions open for 2027–28?</div>
+      <div class="msg b">Hello! Yes, LKG admissions for 2027–28 are open. You'll need your child's birth certificate, Aadhaar copy and two passport-size photos.</div>
+      <div class="msg p">Can I visit the school this week?</div>
+      <div class="msg b">Of course. School visits are on weekdays between 10 am and 1 pm. Would you like our admissions office to call you to fix a time?</div>
+      <div class="msg p">Yes please. I also want to ask about a fee concession.</div>
+      <div class="msg h">Passed to the admissions office</div>
+      <div class="msg b">Thank you! Fee concessions are handled by our admissions team, so I've passed your request to them. They will call you soon.</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.how .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px;margin-top:28px;counter-reset:s}
+.how .step{border-left:3px solid var(--saffron);padding:4px 0 4px 18px}
+.how .step b{display:block;font-size:19px;color:var(--ind);margin-bottom:4px}
+.how .step p{color:var(--muted);margin:0}
+.safe{margin-top:34px;background:var(--lav);border-radius:20px;padding:22px 24px}
+.safe b{color:var(--ind)}
+.safe p{margin:0;max-width:none}
+</style>
+<section class="band how" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step"><b>Set up for you</b><p>Each Panmugi learns your organisation's own information – timings, fees, rules and common questions.</p></div>
+      <div class="step"><b>Answers with care</b><p>It replies in a warm, simple way and only shares what you have approved.</p></div>
+      <div class="step"><b>Your team stays in charge</b><p>When a question needs a person, Panmugi passes it to your staff.</p></div>
+    </div>
+    <div class="safe"><p><b>A teammate, not a replacement.</b> Panmugi handles the repeated questions so your people can give their time to the conversations that matter.</p></div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--ind-d);color:#fff;text-align:center}
+.contact h2{color:#fff}
+.contact p{margin:0 auto 22px;color:#ddd6f5}
+.contact .num{font-size:22px;font-weight:600;margin-bottom:26px}
+.contact .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}
+.contact .btn-w{background:var(--saffron);color:#24160a}
+.contact .btn-o{border-color:#fff;color:#fff}
+.contact .soc a{color:#ffd6aa;margin:0 10px;display:inline-block;padding:6px 0;font-weight:500}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Join early access</h2>
+    <p>Interested in trying Panmugi at your school or clinic? We are looking for a few early partners to try it first and help shape it. Message us to join.</p>
+    <div class="num">+91 90801 99245</div>
+    <div class="cta">
+      <a class="btn btn-w" href="https://wa.me/919080199245">Chat on WhatsApp</a>
+      <a class="btn btn-o" href="tel:+919080199245">Call us</a>
+    </div>
+    <div class="soc"><a href="https://www.facebook.com/panmugi">Facebook</a><a href="https://www.instagram.com/panmugi.ai">Instagram</a><a href="https://www.linkedin.com/company/panmugi">LinkedIn</a></div>
+  </div>
+</section>
+
+<style>
+footer{background:#150150;color:#bdb4dc;text-align:center;padding:22px 18px;font-size:15px}
+footer p{margin:0 auto}
+footer a{color:#fff}
+</style>
+<footer>
+  <p>© 2026 Panmugi · A product by <a href="../">Ayakala</a> · Dindigul, Tamil Nadu</p>
+</footer>
+
+<script>
+{const k=document.getElementById('pmark');
+ if(k){k.addEventListener('click',()=>{const h=document.querySelector('.hero h1 .t1'),d=document.querySelector('.hero .div'),h2=document.querySelector('.hero h1 .t2');const s=k.querySelector('svg');s.replaceWith(s.cloneNode(true));[h,h2,d].forEach(e=>{e.style.animation='none';void e.offsetWidth;e.style.animation=''})})}}
+</script>
+</body>
+</html>
