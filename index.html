@@ -359,5 +359,11 @@ footer p{margin:0 auto}
  Promise.all([load('assets/k-line.png'),load('assets/k-order.png')]).then(([a,b])=>{if(!a||!b)return;src=data(a);ord=data(b);if(still){cv.getContext('2d').putImageData(src,0,0)}else play()});
  k.addEventListener('click',()=>{const s=k.querySelector('svg');s.replaceWith(s.cloneNode(true));play()});}
 </script>
+<script>
+/* Keep menu links from hiding section headings under the sticky menu (taller on phones) */
+(function(){var t=document.querySelector('.top');if(!t)return;
+function f(){document.documentElement.style.scrollPaddingTop=(t.offsetHeight+8)+'px';}
+f();addEventListener('resize',f);addEventListener('load',f);})();
+</script>
 </body>
 </html>
